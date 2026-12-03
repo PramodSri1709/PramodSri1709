@@ -47,6 +47,6 @@ A few earlier projects from this account:
 
 ## 🤝 Connect
 
-[LinkedIn](https://www.linkedin.com/in/pramod-sri/) · [About.me](https://about.me/pramodsrinivas) · [X](https://twitter.com/pramodsri17091) · [CodeSandbox](https://codesandbox.com/pramodsri)
+[LinkedIn](https://www.linkedin.com/in/pramod-sri/) · [About.me](https://about.me/pramodsrinivas) · [CodeSandbox](https://codesandbox.com/pramodsri)
 
 [Résumé](https://drive.google.com/file/d/18C3hKz3e1YC3CI9XhinKg1Q22khtKeR3/view?usp=drive_link) · [Email](mailto:prasma403@gmail.com)
