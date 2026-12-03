@@ -1,32 +1,17 @@
-<h1 align="center">Hi 👋, I'm Pramod Srinivas</h1>
-<h3 align="center">Skilled Test Engineer</h3>
+# Pramod Srinivas
 
-<p align="left"> <a href="https://twitter.com/pramodsri17091" target="blank"><img src="https://img.shields.io/twitter/follow/pramodsri17091?logo=twitter&style=for-the-badge" alt="pramodsri17091" /></a> </p>
+**Lead AI Engineer at HCLTech** · Generative AI · Robotics Software
 
-- 🔭 I’m currently working on **Automation Testing**
+I develop generative AI applications and robotics software. My AI work focuses on agentic retrieval-augmented generation (RAG), hybrid search, and local language models. In robotics, I work with ROS (Robot Operating System) and ROS 2 for robot control and software integration.
 
-- 🌱 I’m currently learning **API Testing**
+## Technical focus
 
-- 👨‍💻 All of my projects are available at [https://www.linkedin.com/in/pramod-sri/](https://www.linkedin.com/in/pramod-sri/)
+- **Generative AI:** Agentic RAG, hybrid retrieval, and local LLMs
+- **Robotics:** ROS and ROS 2, robot control, and software integration
+- **Development:** Python, Java, Git, and Docker
 
-- 📝 I regularly write articles on [https://about.me/pramodsrinivas](https://about.me/pramodsrinivas)
+## Connect
 
-- 💬 Ask me about **Selenium, Maven, TestNG**
+[LinkedIn](https://www.linkedin.com/in/pramod-sri/) · [About.me](https://about.me/pramodsrinivas) · [X](https://twitter.com/pramodsri17091) · [CodeSandbox](https://codesandbox.com/pramodsri)
 
-- 📫 How to reach me **prasma403@gmail.com**
-
-- 📄 Know about my experiences [https://drive.google.com/file/d/18C3hKz3e1YC3CI9XhinKg1Q22khtKeR3/view?usp=drive_link](https://drive.google.com/file/d/18C3hKz3e1YC3CI9XhinKg1Q22khtKeR3/view?usp=drive_link)
-
-- ⚡ Fun fact **It turns out my life events have a weird sense of timing with movie releases**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://twitter.com/pramodsri17091" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="pramodsri17091" height="30" width="40" /></a>
-<a href="https://linkedin.com/in/pramod-sri" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="pramod-sri" height="30" width="40" /></a>
-<a href="https://codesandbox.com/pramodsri" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codesandbox.svg" alt="pramodsri" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> </p>
-
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=pramodsri1709&show_icons=true&locale=en&layout=compact" alt="pramodsri1709" /></p>
+[Résumé](https://drive.google.com/file/d/18C3hKz3e1YC3CI9XhinKg1Q22khtKeR3/view?usp=drive_link) · [Email](mailto:prasma403@gmail.com)
